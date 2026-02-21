@@ -1,0 +1,75 @@
+# Vector store & indexes (too large / user-specific)
+.lancedb_v2/
+.lancedb/
+.chromadb/
+
+# User content folders
+FinBooks/
+FinArticles/
+FinNotion/
+FinSocial/
+
+# Runtime artifacts
+.enrich_queue.json
+.enrich_results.json
+.enrich_results.json.done
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+dist/
+build/
+*.egg
+
+# Environments
+.env
+.venv
+venv/
+env/
+
+# IDE / tool config
+.vscode/
+.idea/
+*.code-workspace
+
+# AI tool dirs
+.adal/
+.agent/
+.agents/
+.augment/
+.claude/
+.cline/
+.codebuddy/
+.commandcode/
+.continue/
+.cortex/
+.crush/
+.factory/
+.goose/
+.iflow/
+.junie/
+.kilocode/
+.kiro/
+.kode/
+.mcpjam/
+.mux/
+.neovate/
+.openhands/
+.pi/
+.pochi/
+.qoder/
+.qwen/
+.roo/
+.trae/
+.vibe/
+.windsurf/
+.zencoder/
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
